@@ -154,4 +154,4 @@ Add your token to the bot:
 
 ---
 
-[← Back to Installation](Installation) | [Next: First Steps →](First-Steps)
+[← Back to Installation](Installation) | [Next: First Steps →](First‐Steps)
