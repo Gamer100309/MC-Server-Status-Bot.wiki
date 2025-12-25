@@ -9,7 +9,7 @@ Complete installation instructions for all supported platforms.
 - [Windows Installation](#-windows-installation)
 - [Linux Installation](#-linux-installation)
 - [macOS Installation](#-macos-installation)
-- [Manual Installation](#-manual-installation)
+- [Manual Installation](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/Installation#%EF%B8%8F-manual-installation)
 
 ---
 
