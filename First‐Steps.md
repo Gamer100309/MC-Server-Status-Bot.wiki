@@ -8,7 +8,7 @@ Get started with your MC Server Status Bot after installation.
 
 Before starting, ensure you have:
 - ✅ Bot installed ([Installation Guide](Installation))
-- ✅ Discord bot created and invited ([Discord Bot Setup](Discord-Bot-Setup))
+- ✅ Discord bot created and invited ([Discord Bot Setup](Discord‐Bot‐Setup))
 - ✅ Bot online and running
 
 ---
@@ -175,7 +175,7 @@ Now that your bot is running:
 
 - 📖 [Learn all commands](Commands)
 - ⚙️ [Advanced configuration](Configuration)
-- 🌍 [Help translate](Contributing-Translations)
+- 🌍 [Help translate](Contributing‐Translations)
 - 🐛 [Report issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
 
 ---
