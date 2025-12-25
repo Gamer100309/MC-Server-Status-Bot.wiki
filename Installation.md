@@ -180,7 +180,7 @@ npm install
    }
 ```
 
-See our [Discord Bot Setup Guide](Discord-Bot-Setup) for help getting a token.
+See our [Discord Bot Setup Guide](Discord‐Bot‐Setup) for help getting a token.
 
 ### Step 5: Start the Bot
 ```bash
@@ -229,7 +229,7 @@ After successful installation:
 
 1. [Create a Discord Bot](Discord‐Bot‐Setup) - Get your bot token
 2. [Configure the Bot](Configuration) - Customize settings
-3. [First Steps](First-Steps) - Add your first server
+3. [First Steps](First‐Steps) - Add your first server
 4. [Commands Reference](Commands) - Learn available commands
 
 ---
