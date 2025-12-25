@@ -13,7 +13,7 @@
 New to the bot? Start here:
 
 1. **[Installation Guide](Installation)** - Get the bot up and running
-2. **[Discord Bot Setup](Discord-Bot-Setup)** - Create and configure your Discord bot
+2. **[Discord Bot Setup](Discord‐Bot‐Setup)** - Create and configure your Discord bot
 3. **[First Steps](First-Steps)** - Basic configuration and usage
 4. **[Commands Reference](Commands)** - All available commands
 
