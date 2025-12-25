@@ -7,44 +7,44 @@ Overview of the bot's code organization and architecture.
 ## 🗂️ Directory Structure
 ```
 MC-Server-Status-Bot/
-├── Mc Server Stats Bot/
-│   ├── index.js                 # Main entry point
-│   ├── package.json             # Dependencies
-│   ├── global-config.json       # Global configuration
+├── Mc Server Stats Bot/          # Main bot directory
+│   ├── index.js                  # Main entry point
+│   ├── package.json              # Dependencies
+│   ├── global-config.json        # Global configuration
 │   │
-│   ├── classes/                 # Core classes
-│   │   ├── StatusChecker.js     # Server status checking
-│   │   ├── CommandHandler.js    # Command processing
-│   │   ├── ConfigManager.js     # Configuration management
-│   │   ├── EmbedBuilder.js      # Discord embed creation
-│   │   ├── IconManager.js       # Server icon handling
+│   ├── classes/                  # Core classes
+│   │   ├── StatusChecker.js      # Server status checking
+│   │   ├── CommandHandler.js     # Command processing
+│   │   ├── ConfigManager.js      # Configuration management
+│   │   ├── EmbedBuilder.js       # Discord embed creation
+│   │   ├── IconManager.js        # Server icon handling
 │   │   ├── InteractionHandler.js # Button/menu interactions
-│   │   ├── Logger.js            # Logging utility
-│   │   ├── MessageHandler.js    # Message management
-│   │   ├── MonitoringManager.js # Status monitoring
-│   │   ├── PermissionManager.js # Permission checking
-│   │   ├── SetupMenus.js        # Setup menu system
-│   │   └── StateManager.js      # State management
+│   │   ├── Logger.js             # Logging utility
+│   │   ├── MessageHandler.js     # Message management
+│   │   ├── MonitoringManager.js  # Status monitoring
+│   │   ├── PermissionManager.js  # Permission checking
+│   │   ├── SetupMenus.js         # Setup menu system
+│   │   └── StateManager.js       # State management
 │   │
-│   ├── configs/                 # Per-guild configurations
-│   │   └── [guild-id].json      # Guild-specific settings
+│   ├── configs/                  # Per-guild configurations
+│   │   └── [guild-id].json       # Guild-specific settings
 │   │
-│   ├── texts/                   # Language files
-│   │   ├── en.json              # English
-│   │   └── de.json              # German
+│   ├── texts/                    # Language files
+│   │   ├── en.json               # English
+│   │   └── de.json               # German
 │   │
-│   ├── Debug/                   # Debug & testing tools
-│   │   ├── master-debug.js      # Master debug script
-│   │   ├── token-validator.js   # Token validation
-│   │   ├── config-validator.js  # Config validation
-│   │   ├── network-test.js      # Network testing
+│   ├── Debug/                    # Debug & testing tools
+│   │   ├── master-debug.js       # Master debug script
+│   │   ├── token-validator.js    # Token validation
+│   │   ├── config-validator.js   # Config validation
+│   │   ├── network-test.js       # Network testing
 │   │   └── ... (30+ tools)
 │   │
-│   └── LICENSE                  # GPL v3.0 license
+│   └── LICENSE                   # GPL v3.0 license
 │
-├── install.sh                   # Linux one-line installer
-├── README.md                    # Main documentation
-└── ... (build scripts, debug tools)
+├── install.sh                    # Linux one-line installer
+├── .gitignore                    # Git ignore rules
+└── README.md                     # Main documentation
 ```
 
 ---
@@ -53,7 +53,7 @@ MC-Server-Status-Bot/
 
 ### Entry Point
 
-**File:** `index.js`
+**File:** `Mc Server Stats Bot/index.js`
 
 **Responsibilities:**
 - Initialize Discord client
@@ -242,7 +242,7 @@ Main Menu
 
 ### Text Files
 
-**Location:** `texts/`
+**Location:** `Mc Server Stats Bot/texts/`
 
 **Structure:**
 ```json
@@ -270,6 +270,8 @@ const texts = require(`./texts/${language}.json`);
 
 ### Debug Directory
 
+**Location:** `Mc Server Stats Bot/Debug/`
+
 **Purpose:** Testing and diagnostics
 
 **Categories:**
@@ -293,6 +295,32 @@ const texts = require(`./texts/${language}.json`);
 - `fix-syntax.js` - Fix JSON syntax
 - `export-report.js` - Export debug report
 - `health-monitor.js` - Health check
+
+---
+
+## 🚀 Installation Script
+
+### install.sh
+
+**Location:** Root directory
+
+**Purpose:** One-line Linux installation
+
+**Usage:**
+```bash
+curl -sSL https://raw.githubusercontent.com/Gamer100309/MC-Server-Status-Bot/main/install.sh | bash
+```
+
+**Features:**
+- Auto-detects architecture (x64/ARM64)
+- Downloads correct installer
+- Makes executable
+- Runs installation
+- Cleanup
+
+**Supported architectures:**
+- x86_64 (standard Linux)
+- aarch64/arm64 (Raspberry Pi, ARM servers)
 
 ---
 
