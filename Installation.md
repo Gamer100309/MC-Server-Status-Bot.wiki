@@ -49,44 +49,30 @@ The bot is ready to use! You can:
 
 ## 🐧 Linux Installation
 
-### One-Line Install (Recommended)
+**Method 1: One-Line Install (Easiest)**
 
 Simply paste this command in your terminal:
 ```bash
-curl -sSL https://raw.githubusercontent.com/Gamer100309/MC-Server-Status-Bot/main/install.sh | bash
+bash <(curl -sSL https://raw.githubusercontent.com/Gamer100309/MC-Server-Status-Bot/main/install.sh)
 ```
 
-The script automatically:
-- ✅ Detects your architecture (x64 or ARM64)
-- ✅ Downloads the correct installer
-- ✅ Runs the installation process
+The script automatically detects your architecture (x64 or ARM64) and downloads the correct installer!
 
-### Manual Download
+**Method 2: Manual Download**
 
 **For standard Linux (Ubuntu, Debian, Fedora, etc.):**
 ```bash
-# Download
-wget https://github.com/Gamer100309/MC-Server-Status-Bot/releases/latest/download/RedCity_Industries_MC_Stats_Bot_Installer_Linux_x64
-
-# Make executable
+wget https://github.com/Gamer100309/MC-Server-Status-Bot/releases/download/v5.1.0_Release/RedCity_Industries_MC_Stats_Bot_Installer_Linux_x64
 chmod +x RedCity_Industries_MC_Stats_Bot_Installer_Linux_x64
-
-# Run
 ./RedCity_Industries_MC_Stats_Bot_Installer_Linux_x64
 ```
 
-**For Raspberry Pi / ARM64:**
+**For Raspberry Pi / ARM64 systems:**
 ```bash
-# Download
-wget https://github.com/Gamer100309/MC-Server-Status-Bot/releases/latest/download/RedCity_Industries_MC_Stats_Bot_Installer_Linux_ARM64
-
-# Make executable
+wget https://github.com/Gamer100309/MC-Server-Status-Bot/releases/download/v5.1.0_Release/RedCity_Industries_MC_Stats_Bot_Installer_Linux_ARM64
 chmod +x RedCity_Industries_MC_Stats_Bot_Installer_Linux_ARM64
-
-# Run
 ./RedCity_Industries_MC_Stats_Bot_Installer_Linux_ARM64
 ```
-
 ### Installing Node.js (if needed)
 
 **Ubuntu/Debian:**
