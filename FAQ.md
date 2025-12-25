@@ -55,7 +55,7 @@ Very light:
 
 ### Do I need my own Discord bot?
 
-Yes! You need to create a bot on Discord Developer Portal. See [Discord Bot Setup](Discord-Bot-Setup).
+Yes! You need to create a bot on Discord Developer Portal. See [Discord Bot Setup](Discord‐Bot‐Setup).
 
 ### Can multiple people use the same bot?
 
@@ -181,7 +181,7 @@ For advanced customization, edit `languages/[language].json`
 
 ### How do I add a new language?
 
-See our [Contributing Translations](Contributing-Translations) guide!
+See our [Contributing Translations](Contributing‐Translations) guide!
 
 ### Can I modify existing translations?
 
@@ -193,7 +193,7 @@ Currently:
 - 🇬🇧 English (`en`)
 - 🇩🇪 German (`de`)
 
-More coming! [Contribute yours!](Contributing-Translations)
+More coming! [Contribute yours!](Contributing‐Translations)
 
 ---
 
