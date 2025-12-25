@@ -13,7 +13,7 @@
 - [FAQ](FAQ)
 
 ### 🌍 Contributing
-- [Contributing Translations](Contributing-Translations)
+- [Contributing Translations](Contributing‐Translations)
 - [Translation Guidelines](Translation-Guidelines)
 - [Contributing Code](Contributing-Code)
 
