@@ -26,7 +26,6 @@ Before starting, ensure you have:
 ## Step 2: Check Permissions
 
 Run `/checkperms` in the channel where you want status messages:
-
 ```
 /checkperms
 ```
@@ -47,9 +46,9 @@ Run `/checkperms` in the channel where you want status messages:
 ## Step 3: Add Your First Server
 
 1. Run the setup command:
-   ```
+```
    /setup
-   ```
+```
 
 2. Click **"Add Server"** button
 
@@ -177,7 +176,7 @@ Now that your bot is running:
 - 📖 [Learn all commands](Commands)
 - ⚙️ [Advanced configuration](Configuration)
 - 🌍 [Help translate](Contributing-Translations)
-- 🐛 [[Report issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
+- 🐛 [Report issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
 
 ---
 
