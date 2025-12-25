@@ -6,7 +6,7 @@ Complete installation instructions for all supported platforms.
 
 ## 🎯 Choose Your Platform
 
-- [Windows Installation](#windows-installation)
+- [Windows Installation](#-windows-installation)
 - [Linux Installation](#linux-installation)
 - [macOS Installation](#macos-installation)
 - [Manual Installation](#manual-installation)
