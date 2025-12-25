@@ -125,9 +125,9 @@ server-authoritative-movement=server-auth
    - Edit `configs/[guild-id].json`
 
 2. **Restart monitoring:**
-   ```
+```
    /reload
-   ```
+```
 
 3. **Check bot logs:**
    - Look for errors
@@ -166,9 +166,9 @@ server-authoritative-movement=server-auth
    - Not below "muted" roles
 
 3. **Run diagnostic:**
-   ```
+```
    /checkperms
-   ```
+```
 
 ---
 
@@ -189,16 +189,16 @@ server-authoritative-movement=server-auth
 **Solution:**
 
 1. Edit `global-config.json`:
-   ```json
+```json
    {
      "language": "en"
    }
-   ```
+```
 
 2. Reload:
-   ```
+```
    /reload
-   ```
+```
 
 **Available:** `en`, `de`
 
@@ -209,9 +209,9 @@ server-authoritative-movement=server-auth
 **Solutions:**
 
 1. **Switch to English temporarily:**
-   ```json
+```json
    { "language": "en" }
-   ```
+```
 
 2. **Report the issue:**
    - GitHub Issues
@@ -267,11 +267,11 @@ This clears cache and fetches fresh icon.
    - If grows continuously, report bug
 
 3. **Reduce update frequency:**
-   ```json
+```json
    {
      "updateInterval": 120000
    }
-   ```
+```
    (2 minutes instead of 1)
 
 ---
@@ -283,20 +283,20 @@ This clears cache and fetches fresh icon.
 **Solutions:**
 
 1. **Reinstall dependencies:**
-   ```bash
+```bash
    rm -rf node_modules
    npm install
-   ```
+```
 
 2. **Check breaking changes:**
-   - Read [[Changelog](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
+   - Read [Changelog](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
    - May need to update config
 
 3. **Rollback if needed:**
-   ```bash
+```bash
    git checkout [previous-version]
    npm install
-   ```
+```
 
 ---
 
@@ -349,7 +349,7 @@ This clears cache and fetches fresh icon.
    - Check for missing commas, brackets
 
 2. **Common mistakes:**
-   ```json
+```json
    // ❌ WRONG
    {
      "token": "abc123",  // No comma on last item
@@ -359,7 +359,7 @@ This clears cache and fetches fresh icon.
    {
      "token": "abc123"
    }
-   ```
+```
 
 3. **Restore from backup:**
    - Use your backup (you made one, right?)
@@ -379,9 +379,9 @@ This clears cache and fetches fresh icon.
    - Must be in `configs/` folder
 
 3. **Reload:**
-   ```
+```
    /reload
-   ```
+```
 
 ---
 
@@ -432,12 +432,12 @@ If your issue isn't listed here:
    - Recent errors often indicate the problem
 
 2. **Search existing issues:**
-   - [[GitHub Issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
+   - [GitHub Issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
    - Your problem might be solved already
 
 3. **Ask for help:**
-   - [[GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
-   - [[Report a Bug](https://github.com/Gamer100309/MC-Server-Status-Bot/issues/new)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues/new)
+   - [GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
+   - [Report a Bug](https://github.com/Gamer100309/MC-Server-Status-Bot/issues/new)
 
 **When asking for help, include:**
 - Bot version
