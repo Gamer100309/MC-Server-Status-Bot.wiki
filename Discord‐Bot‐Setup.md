@@ -53,7 +53,29 @@ This ensures the bot creates a proper role when invited:
 
 ---
 
-## Step 4: Get Invite Link
+## Step 4: Bot Privacy Settings (Optional)
+
+If you want to prevent others from adding your bot to their servers:
+
+1. Click on **"Bot"** in the left sidebar
+2. Scroll down to **"Authorization Flow"**
+3. Find **"Public Bot"** toggle
+4. **Disable** the toggle (slide to OFF/gray)
+
+**What this does:**
+- ✅ Only YOU can invite the bot to servers
+- ✅ Others cannot use your invite link to add it to their servers
+- ✅ Recommended for private/personal bots
+
+**Leave enabled if:**
+- You want others to be able to add your bot
+- You're creating a public bot for the community
+
+> 💡 **Tip:** For personal server monitoring, disable "Public Bot" to keep your bot private!
+
+---
+
+## Step 5: Get Invite Link
 
 1. Stay in the **"Installation"** tab
 2. Scroll to **"Install Link"**
@@ -69,7 +91,7 @@ This ensures the bot creates a proper role when invited:
 
 ---
 
-## Step 5: Configure the Bot
+## Step 6: Configure the Bot
 
 Add your token to the bot:
 
@@ -132,4 +154,4 @@ Add your token to the bot:
 
 ---
 
-[← Back to Installation](Installation) | [Next: First Steps →](First‐Steps)
+[← Back to Installation](Installation) | [Next: First Steps →](First-Steps)
