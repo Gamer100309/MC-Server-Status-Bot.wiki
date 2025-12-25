@@ -366,7 +366,7 @@ start_bot.bat
 ## 🔗 Related Pages
 
 - [Installation](Installation) - Getting started
-- [First Steps](First-Steps) - Initial setup
+- [First Steps](First‐Steps) - Initial setup
 - [Commands](Commands) - Available commands
 - [Troubleshooting](Troubleshooting) - Fix issues
 
