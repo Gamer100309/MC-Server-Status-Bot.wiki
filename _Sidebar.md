@@ -26,6 +26,6 @@
 ---
 
 ### 🔗 Links
-- [[GitHub](https://github.com/Gamer100309/MC-Server-Status-Bot)](https://github.com/Gamer100309/MC-Server-Status-Bot)
-- [[Releases](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
-- [[Issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
+- [GitHub](https://github.com/Gamer100309/MC-Server-Status-Bot)
+- [Releases](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
+- [Issues](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
