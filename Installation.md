@@ -227,7 +227,7 @@ ls
 
 After successful installation:
 
-1. [Create a Discord Bot](Discord-Bot-Setup) - Get your bot token
+1. [Create a Discord Bot](Discord‐Bot‐Setup) - Get your bot token
 2. [Configure the Bot](Configuration) - Customize settings
 3. [First Steps](First-Steps) - Add your first server
 4. [Commands Reference](Commands) - Learn available commands
@@ -240,4 +240,4 @@ Having issues? See our [Troubleshooting Guide](Troubleshooting) for common probl
 
 ---
 
-[← Back to Home](Home) | [Next: Discord Bot Setup →](Discord-Bot-Setup)
+[← Back to Home](Home) | [Next: Discord Bot Setup →](Discord‐Bot‐Setup)
