@@ -4,7 +4,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Discord Bot Setup](Discord‐Bot‐Setup)
-- [First Steps](First-Steps)
+- [First Steps](First‐Steps)
 
 ### 📖 User Guide
 - [Commands](Commands)
