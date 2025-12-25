@@ -282,8 +282,6 @@ Active translators can become maintainers for their language:
 |----------|------|--------|------------|
 | English | `en` | ✅ Complete | @Gamer100309 |
 | German | `de` | ✅ Complete | @Gamer100309 |
-| French | `fr` | 🔄 In Progress | - |
-| Spanish | `es` | 🔄 In Progress | - |
 
 **Want to add yours?** [Start now!](#quick-start)
 
