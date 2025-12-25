@@ -384,4 +384,4 @@ Your effort helps:
 
 ---
 
-[← Back to Contributing Translations](Contributing-Translations) | [Home →](Home)
+[← Back to Contributing Translations](Contributing‐Translations) | [Home →](Home)
