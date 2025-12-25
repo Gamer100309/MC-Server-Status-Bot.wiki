@@ -44,7 +44,7 @@ We welcome translation contributions in any language!
 ### Step 1: Get the Template
 
 1. Go to the repository
-2. Navigate to `Mc Server Stats Bot/languages/`
+2. Navigate to `Mc Server Stats Bot/texts/`
 3. Download `en.json` (English template)
 
 ### Step 2: Create Your Language File
@@ -190,7 +190,7 @@ Before submitting:
 
 ### Local Testing
 
-1. Place your language file in `languages/`
+1. Place your language file in `Mc Server Stats Bot/texts/`
 2. Edit `global-config.json`:
 ```json
    {
@@ -216,7 +216,7 @@ Before submitting:
 ### Via Pull Request (Recommended)
 
 1. **Fork the repository**
-2. **Add your language file** to `languages/`
+2. **Add your language file** to `Mc Server Stats Bot/texts/`
 3. **Create Pull Request:**
    - Title: `Add [Language] translation`
    - Use [Language File PR template](.github/PULL_REQUEST_TEMPLATE.md)
