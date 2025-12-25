@@ -31,7 +31,7 @@ New to the bot? Start here:
 
 ### 🌍 For Contributors
 
-- **[Contributing Translations](Contributing-Translations)** - Add a new language
+- **[Contributing Translations](Contributing‐Translations)** - Add a new language
 - **[Translation Guidelines](Translation-Guidelines)** - Best practices for translations
 - **[Contributing Code](Contributing-Code)** - How to contribute code changes
 
