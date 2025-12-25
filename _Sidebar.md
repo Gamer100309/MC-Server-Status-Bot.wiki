@@ -3,7 +3,7 @@
 ### 🚀 Getting Started
 - [Home](Home)
 - [Installation](Installation)
-- [Discord Bot Setup](Discord-Bot-Setup)
+- [Discord Bot Setup](Discord‐Bot‐Setup)
 - [First Steps](First-Steps)
 
 ### 📖 User Guide
