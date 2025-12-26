@@ -126,7 +126,7 @@ The bot is **still running somewhere!**
 
 **How to find it:**
 
-See the complete guide: **[How to Stop the Bot](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot#%EF%B8%8F-special-case-background-mode-from-installer)**
+See the complete guide: **[How to Stop the Bot](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot)**
 
 **Special checks:**
 
