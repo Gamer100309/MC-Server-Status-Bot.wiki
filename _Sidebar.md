@@ -9,7 +9,7 @@
 ### 📖 User Guide
 - [Commands](Commands)
 - [Configuration](Configuration)
-- [How to Stop the Bot](How-to-Stop-the-Bot)
+- [How to Stop the Bot](How‐to‐Stop‐the‐Bot)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
