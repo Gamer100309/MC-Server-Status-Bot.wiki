@@ -376,17 +376,17 @@ Always backup `configs/` before updating!
 ### How do I know when updates are available?
 
 - Watch the GitHub repo
-- Check [[Releases](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
+- Check [Releases(https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
 - Join Discussions for announcements
 
 ---
 
 ## 📚 Still Have Questions?
 
-- 💬 [[GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
-- 🐛 [[Report an Issue](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
-- 📖 [Read Full Documentation](Home)
+- 💬 [GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
+- 🐛 [Report an Issue](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
+- 📖 [Read Full Documentation](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki)
 
 ---
 
-[← Back to Home](Home)
+[← Back to Home](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki)
