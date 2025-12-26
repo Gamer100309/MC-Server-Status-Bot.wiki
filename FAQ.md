@@ -55,7 +55,7 @@ Very light:
 
 ### Do I need my own Discord bot?
 
-Yes! You need to create a bot on Discord Developer Portal. See [Discord Bot Setup](Discord‐Bot‐Setup).
+Yes! You need to create a bot on Discord Developer Portal. See [Discord Bot Setup](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/Discord%E2%80%90Bot%E2%80%90Setup).
 
 ### Can multiple people use the same bot?
 
@@ -68,6 +68,86 @@ Common causes:
 2. Missing `applications.commands` scope
 3. No permissions in channel
 4. Discord cache (restart Discord)
+
+---
+
+## 🛑 Stopping the Bot
+
+### How do I stop the bot?
+
+See the complete guide: **[How to Stop the Bot](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot)**
+
+**Quick commands:**
+- **Windows:** `taskkill /F /IM node.exe`
+- **Linux/macOS:** `pkill -f "node index.js"`
+
+**Started in background mode?** The bot might run as the installer binary. See the [full guide](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot#%EF%B8%8F-special-case-background-mode-from-installer).
+
+---
+
+### Why is my bot sending embeds twice (or multiple times)?
+
+**Cause:** The bot is running multiple times!
+
+**How to check:**
+
+**Windows:**
+```cmd
+tasklist | findstr "node.exe"
+```
+
+**Linux/macOS:**
+```bash
+ps aux | grep "node index.js" | grep -v grep
+```
+
+If you see **multiple** processes, you have multiple bot instances running.
+
+**Solution:**
+1. Stop ALL bot processes - see [How to Stop the Bot](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot)
+2. Start the bot only ONCE
+3. Verify only one process is running
+
+---
+
+### Why is my bot still showing online in Discord after I stopped it?
+
+**Wait a few minutes!** Discord can take 2-5 minutes to update the bot's status.
+
+**If bot is still online after 5+ minutes:**
+
+The bot is **still running somewhere!**
+
+**Check these locations:**
+1. **Your PC** - Check Task Manager / terminal
+2. **VPS/Server** - SSH and check processes
+3. **Another computer** - Did you start it somewhere else?
+4. **Background process** - Installer binary might still be running
+
+**How to find it:**
+
+See the complete guide: **[How to Stop the Bot](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/How%E2%80%90to%E2%80%90Stop%E2%80%90the%E2%80%90Bot#%EF%B8%8F-special-case-background-mode-from-installer)**
+
+**Special checks:**
+
+**Linux - Check for installer binary:**
+```bash
+ps aux | grep "RedCity_Industries" | grep -v grep
+pkill -9 -f "RedCity_Industries"
+```
+
+**Windows - Check for installer binary:**
+```cmd
+tasklist | findstr "RedCity_Industries"
+taskkill /F /IM RedCity_Industries*.exe
+```
+
+**Still online?** Check the logs:
+```bash
+tail -f logs/bot-$(date +%Y-%m-%d).log
+```
+
+Then run a command in Discord. If the log updates, the bot is running on that machine!
 
 ---
 
@@ -181,7 +261,7 @@ For advanced customization, edit `languages/[language].json`
 
 ### How do I add a new language?
 
-See our [Contributing Translations](Contributing‐Translations) guide!
+See our [Contributing Translations](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/Contributing%E2%80%90Translations) guide!
 
 ### Can I modify existing translations?
 
@@ -193,7 +273,7 @@ Currently:
 - 🇬🇧 English (`en`)
 - 🇩🇪 German (`de`)
 
-More coming! [Contribute yours!](Contributing‐Translations)
+More coming! [Contribute yours!](https://github.com/Gamer100309/MC-Server-Status-Bot/wiki/Contributing%E2%80%90Translations)
 
 ---
 
@@ -296,15 +376,15 @@ Always backup `configs/` before updating!
 ### How do I know when updates are available?
 
 - Watch the GitHub repo
-- Check [Releases](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
+- Check [[Releases](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)](https://github.com/Gamer100309/MC-Server-Status-Bot/releases)
 - Join Discussions for announcements
 
 ---
 
 ## 📚 Still Have Questions?
 
-- 💬 [GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
-- 🐛 [Report an Issue](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
+- 💬 [[GitHub Discussions](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)](https://github.com/Gamer100309/MC-Server-Status-Bot/discussions)
+- 🐛 [[Report an Issue](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)](https://github.com/Gamer100309/MC-Server-Status-Bot/issues)
 - 📖 [Read Full Documentation](Home)
 
 ---
